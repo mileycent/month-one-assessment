@@ -1,0 +1,23 @@
+# Local terraform directory (contains provider binaries)
+.terraform/
+
+# Terraform State files (Contains sensitive infrastructure data)
+*.tfstate
+*.tfstate.backup
+*.tfstate.lock.info
+
+# Variable files (Contains your actual passwords and IP address)
+# Note: DO NOT ignore terraform.tfvars.example
+terraform.tfvars
+
+# SSH Private and Public Keys
+*.pem
+*.pub
+
+# Logs
+*.log
+crash.log
+
+# Operating System files
+.DS_Store
+Thumbs.db
